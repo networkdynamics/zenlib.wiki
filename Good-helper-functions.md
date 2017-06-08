@@ -11,4 +11,4 @@ Would be nice to bring graph properties inside the graph object:
 
   * Graph.components
 
-Add __repr__ to `Graph`, `CommunitySet`, `Community`
+Add `__repr__` to `Graph`, `CommunitySet`, `Community`
